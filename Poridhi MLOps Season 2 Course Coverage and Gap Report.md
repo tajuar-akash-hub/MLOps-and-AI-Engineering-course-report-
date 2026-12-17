@@ -16,7 +16,7 @@
 
 **Labs still to cover** -- I found published Season 2 equivalents for **52 roadmap lab assignments**. I listed the remaining **251** by exact number and title. Among them, **109** have partial Season 2 practice, **49** have practice in the related catalog, and **93** have no match I found.
 
-[Full syllabus](Poridhi%20MLOps%20Season%202%20Full%20Syllabus.md) · [Class recordings and lab links](Poridhi%20MLOps%20Season%202%20Class%20Recordings%20Report.md) · [Lab coverage inventory](Poridhi%20MLOps%20Season%202%20Lab%20Coverage.md)
+[MLOps Season 2 course and roadmap](https://poridhi.io/course-content/v2/689c8df7a1f6c3e5abdfefba/0/0) · [Season 2 lab catalog](https://poridhi.io/lab-group-modules/68eb5ecf9f04a10ff512cbc4)
 
 ## Coverage legend
 

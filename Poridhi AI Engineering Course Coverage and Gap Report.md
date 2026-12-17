@@ -12,7 +12,7 @@
 
 **Evidence** -- I used 77 sampled positions across the 22 recordings and the 29 checked S1 detail pages. The lab pages showed a shared overview, so I used the specific titles and the class demos where available to assess the match.
 
-[Full syllabus](Poridhi%20AI%20Engineering%20Career%20Track%20Syllabus.md) · [Class recordings](Poridhi%20AI%20Engineering%20Class%20Recordings%20Report.md) · [S1 lab inventory](Poridhi%20AI%20Engineering%20S1%20Lab%20Coverage.md)
+[AI Engineering course and roadmap](https://poridhi.io/course-content/v2/68e73986d003e09048a93a71/0/0) · [S1 lab catalog](https://poridhi.io/lab-group-modules/694a3a53d51b36f43c9aff3d)
 
 ## Delivery by stage
 
